@@ -45,7 +45,7 @@ export function NotesBoard() {
     <div className="space-y-4">
       <Card>
         <form onSubmit={addNote} className="flex items-end gap-2">
-          <div className="flex-1">
+          <div className="flex-1">``
             <Input
               id="note-input"
               label="New note"
